@@ -1,0 +1,64 @@
+inputs = [
+    "../Include/NRI.h", 
+    "../Include/NRIDescs.h", 
+    "../Include/Extensions/NRIDescriptorHeap.h",
+    "../Include/Extensions/NRIDeviceCreation.h",
+    "../Include/Extensions/NRIHelper.h",
+    "../Include/Extensions/NRIImgui.h",
+    "../Include/Extensions/NRILowLatency.h",
+    "../Include/Extensions/NRIMeshShader.h",
+    "../Include/Extensions/NRIRayTracing.h",
+    "../Include/Extensions/NRIStreamer.h",
+    "../Include/Extensions/NRISwapChain.h",
+    "../Include/Extensions/NRIUpscaler.h",
+    "../Include/Extensions/NRIVideo.h",
+    ]
+output_folder = "nri"
+package_name = "nri"
+remove_type_prefix = "Nri"
+remove_function_prefix = "nri"
+remove_macro_prefix = "NRI_"
+imports_file = "imports.odin"
+clang_include_paths = ["../Include"]
+clang_defines = { "NRI_FORCE_C" = "1" }
+
+// NRI C flags are integer typedefs plus enums named Nri<Type>_.
+bit_setify = {
+    "NriGraphicsAPI_" = "NriGraphicsAPIFlag"
+    "NriPlaneBits_" = "NriPlaneFlag"
+    "NriFormatSupportBits_" = "NriFormatSupportFlag"
+    "NriStageBits_" = "NriStageFlag"
+    "NriAccessBits_" = "NriAccessFlag"
+    "NriTextureUsageBits_" = "NriTextureUsageFlag"
+    "NriBufferUsageBits_" = "NriBufferUsageFlag"
+    "NriPipelineLayoutBits_" = "NriPipelineLayoutFlag"
+    "NriDescriptorPoolBits_" = "NriDescriptorPoolFlag"
+    "NriDescriptorRangeBits_" = "NriDescriptorRangeFlag"
+    "NriColorWriteBits_" = "NriColorWriteFlag"
+    "NriGraphicsPipelineBits_" = "NriGraphicsPipelineFlag"
+    "NriComputePipelineBits_" = "NriComputePipelineFlag"
+    "NriResolveOpBits_" = "NriResolveOpFlag"
+    "NriRayTracingPipelineBits_" = "NriRayTracingPipelineFlag"
+    "NriMicromapBits_" = "NriMicromapFlag"
+    "NriBottomLevelGeometryBits_" = "NriBottomLevelGeometryFlag"
+    "NriTopLevelInstanceBits_" = "NriTopLevelInstanceFlag"
+    "NriAccelerationStructureBits_" = "NriAccelerationStructureFlag"
+    "NriVideoDecodeBitstreamSourceBits_" = "NriVideoDecodeBitstreamSourceFlag"
+    "NriVideoH264SequenceParameterSetBits_" = "NriVideoH264SequenceParameterSetFlag"
+    "NriVideoH264PictureParameterSetBits_" = "NriVideoH264PictureParameterSetFlag"
+    "NriVideoH264DecodePictureBits_" = "NriVideoH264DecodePictureFlag"
+    "NriVideoH264DecodeReferenceBits_" = "NriVideoH264DecodeReferenceFlag"
+    "NriVideoH265DecodePictureBits_" = "NriVideoH265DecodePictureFlag"
+    "NriVideoH265ProfileTierLevelBits_" = "NriVideoH265ProfileTierLevelFlag"
+    "NriVideoH265VideoParameterSetBits_" = "NriVideoH265VideoParameterSetFlag"
+    "NriVideoH265SequenceParameterSetBits_" = "NriVideoH265SequenceParameterSetFlag"
+    "NriVideoH265PictureParameterSetBits_" = "NriVideoH265PictureParameterSetFlag"
+    "NriVideoH265ShortTermRefPicSetBits_" = "NriVideoH265ShortTermRefPicSetFlag"
+    "NriVideoEncodeBits_" = "NriVideoEncodeFlag"
+    "NriVideoAV1EncodeFeatureBits_" = "NriVideoAV1EncodeFeatureFlag"
+    "NriVideoAV1SequenceBits_" = "NriVideoAV1SequenceFlag"
+    "NriVideoAV1PictureBits_" = "NriVideoAV1PictureFlag"
+    "NriSwapChainBits_" = "NriSwapChainFlag"
+    "NriUpscalerBits_" = "NriUpscalerFlag"
+    "NriDispatchUpscaleBits_" = "NriDispatchUpscaleFlag"
+}

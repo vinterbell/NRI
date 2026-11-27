@@ -69,7 +69,7 @@ Repository organization:
 ## LANGUAGE BINDINGS
 
 - C#: [SharpNRI](https://github.com/Nullpoint56/SharpNRI)
-- Odin: [NRI-Odin](https://github.com/steinarb1234/NRI-Odin)
+- Odin: OdinBindings folder
 
 ## BUILD INSTRUCTIONS
 
